@@ -42,7 +42,7 @@ I build at the intersection of **spatial design**, **AI agents**, and **creative
 </td>
 <td width="50%" valign="top">
 
-### 🎙️ VoiceMind *(in progress)*
+### [🎙️ VoiceMind](https://github.com/kkt-sys/voicemind)
 
 Windows 11 本地优先 AI 语音输入 + Prompt 编译器 + 私有 Markdown 知识库。
 
