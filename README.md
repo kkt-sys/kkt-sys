@@ -65,6 +65,12 @@ Windows 11 本地优先 AI 语音输入 + Prompt 编译器 + 私有 Markdown 知
 </tr>
 </table>
 
+## 📬 Contact
+
+[![Gmail](https://img.shields.io/badge/Gmail-kevinduo027%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kevinduo027@gmail.com)
+
+合作、实习、项目交流，邮件找我。
+
 ## 🛠️ Tech Stack & Skills
 
 <div align="center">
