@@ -84,6 +84,14 @@ Windows 11 本地优先 AI 语音输入 + Prompt 编译器 + 私有 Markdown 知
 
 </div>
 
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/kkt-sys/kkt-sys/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%"/>
+
+</div>
+
 ## 🎯 Now
 
 - 🔨 VoiceMind W2 收尾：SQLite 全文索引、三级上屏注入、真实应用验收
@@ -103,5 +111,9 @@ Windows 11 本地优先 AI 语音输入 + Prompt 编译器 + 私有 Markdown 知
 *Design is how it works in space. Agent is how it works for you.*
 
 ![Profile Views](https://komarev.com/ghpvc/?username=kkt-sys&color=7C5CFF&style=flat-square&label=Profile+Views)
+![Followers](https://img.shields.io/github/followers/kkt-sys?style=flat-square&color=7C5CFF&label=Followers)
+![Stars](https://img.shields.io/github/stars/kkt-sys?style=flat-square&color=B9A7FF&label=Stars)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0614,50:2A1650,100:7C5CFF&height=110&section=footer" width="100%" alt="Footer Wave"/>
 
 </div>
