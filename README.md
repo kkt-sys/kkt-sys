@@ -105,7 +105,7 @@ Windows 11 本地优先 AI 语音输入 + Prompt 编译器 + 私有 Markdown 知
 
 ## 🎯 Now
 
-- 🎙️ **正在搞 VoiceMind** — Windows 11 本地优先的 AI 语音输入工具：说话即上屏，再把口语编译成结构化 Prompt，内容沉淀进私有 Markdown 知识库。语音不上云、数据留在自己机器上。当前 v0.3 已验收，正在做 W2 收尾（SQLite 全文索引、三级上屏注入、真实应用验收），完成后公开
+- 🎙️ **正在搞 VoiceMind** — Windows 11 本地优先的 AI 语音输入工具：说话即上屏，再把口语编译成结构化 Prompt，内容沉淀进私有 Markdown 知识库。语音不上云、数据留在自己机器上。当前 v0.3 已验收，正在做 W2 收尾（SQLite 全文索引、三级上屏注入、真实应用验收）。[项目介绍已公开](https://github.com/kkt-sys/voicemind)，源码 W8 公开 Release
 - 📐 **正在创作 [spatial-design-md](https://github.com/kkt-sys/spatial-design-md)** — 给 AI Agent 读的环境设计展示规范：把「在哪里 → 人怎么走 → 什么感觉」的空间叙事顺序写成 Agent 能执行的硬规则（章节次序、视觉令牌、数字纪律、案例四段式），让 AI 生成的方案页不再套 SaaS 模板。v0.1 已发布，持续迭代中
 - 🎮 游戏策划实习，研究开放世界与空间叙事
 
