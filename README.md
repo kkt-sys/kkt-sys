@@ -75,8 +75,8 @@ Windows 11 本地优先 AI 语音输入 + Prompt 编译器 + 私有 Markdown 知
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=kkt-sys&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B0614&title_color=B9A7FF&icon_color=7C5CFF&text_color=CFC7EA" alt="GitHub Stats"/>
-<img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=kkt-sys&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B0614&title_color=B9A7FF&text_color=CFC7EA" alt="Top Languages"/>
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kkt-sys&theme=tokyonight" alt="GitHub Stats"/>
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kkt-sys&theme=tokyonight" alt="Top Languages"/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=kkt-sys&theme=tokyonight&hide_border=true&background=0B0614&ring=7C5CFF&fire=B9A7FF&currStreakLabel=B9A7FF" alt="GitHub Streak"/>
 
