@@ -106,7 +106,7 @@ Windows 11 本地优先 AI 语音输入 + Prompt 编译器 + 私有 Markdown 知
 ## 🎯 Now
 
 - 🔨 VoiceMind W2 收尾：SQLite 全文索引、三级上屏注入、真实应用验收
-- 🌱 AI 前端 / 生成式 UI × 环境设计规范（DESIGN.md）探索中
+- 📐 **正在创作 [spatial-design-md](https://github.com/kkt-sys/spatial-design-md)** — 给 AI Agent 读的环境设计展示规范：把「在哪里 → 人怎么走 → 什么感觉」的空间叙事顺序写成 Agent 能执行的硬规则（章节次序、视觉令牌、数字纪律、案例四段式），让 AI 生成的方案页不再套 SaaS 模板。v0.1 已发布，持续迭代中
 - 🎮 游戏策划实习，研究开放世界与空间叙事
 
 ## 💡 Philosophy
