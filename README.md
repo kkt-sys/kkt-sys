@@ -52,6 +52,17 @@ Windows 11 本地优先 AI 语音输入 + Prompt 编译器 + 私有 Markdown 知
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### [📐 spatial-design-md](https://github.com/kkt-sys/spatial-design-md)
+
+给 AI Agent 读的环境设计展示规范：在哪里 → 人怎么走 → 什么感觉。章节次序、视觉令牌、数字纪律、案例四段式，让 Agent 按空间逻辑生成方案页，而不是套 SaaS 模板。
+
+`DESIGN.md` `AI Agent` `Environmental Design` `Generative UI`
+
+</td>
+</tr>
 </table>
 
 ## 🛠️ Tech Stack & Skills
