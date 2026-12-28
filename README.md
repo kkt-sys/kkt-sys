@@ -1,55 +1,94 @@
 <div align="center">
 
-# Hi, I'm Kevin-Duo 👋
+<img src="./banner.svg" alt="Kevin-Duo — Environmental Design × AI Agent × Creative Technology" width="100%"/>
 
-### Environmental Design × AI Agent × Creative Technology
+<br/>
 
-设计出身，正在把空间思维带进 AI 产品和交互体验里。
-Building at the intersection of spatial design, AI agents, and creative technology.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=B9A7FF&center=true&vCenter=true&width=720&lines=Design+in+space%2C+Agent+at+work.;Local-first+tools%2C+privacy-first+by+default.;Bare-metal+on+old+hardware%2C+AI+on+new+workflows.;Describe+the+goal.+Verify+everything.)](https://github.com/kkt-sys)
 
-![Focus](https://img.shields.io/badge/Focus-AI_Agent-7C5CFF?style=flat-square)
-![Focus](https://img.shields.io/badge/Focus-Creative_Technology-2EA44F?style=flat-square)
-![Focus](https://img.shields.io/badge/Focus-Environmental_Design-1F6FEB?style=flat-square)
+![Focus](https://img.shields.io/badge/Focus-AI_Agent-7C5CFF?style=for-the-badge)
+![Focus](https://img.shields.io/badge/Focus-Creative_Technology-2EA44F?style=for-the-badge)
+![Focus](https://img.shields.io/badge/Focus-Environmental_Design-1F6FEB?style=for-the-badge)
 
 </div>
 
 ---
 
-## 🧭 What I'm building
+## 🧑‍💻 About Me
 
-- **AI Agent workflows** — 让 Agent 真正接手完整任务，而不只是聊天：工具调用、本地执行、结果验收
-- **AI × Design** — 生成式 UI、设计规范（DESIGN.md）与空间方案的 AI 辅助表达
-- **Local-first tools** — 本地优先、隐私优先的桌面工具，数据留在自己机器上
-- **Bare-metal tinkering** — 在老硬件上写裸机程序，理解系统最底层怎么跑
+设计出身，正在把空间思维带进 AI 产品和交互体验里。
+I build at the intersection of **spatial design**, **AI agents**, and **creative technology** — tools that don't just chat, but actually finish the job and prove it.
 
-## 🚀 Featured
+- 🤖 **AI Agent workflows** — 工具调用、本地执行、结果验收，让 Agent 接手完整任务
+- 🎨 **AI × Design** — 生成式 UI、设计规范（DESIGN.md）、空间方案的 AI 辅助表达
+- 🔒 **Local-first tools** — 本地优先、隐私优先，数据留在自己机器上
+- 🕹️ **Bare-metal tinkering** — 在老硬件上写裸机程序，理解系统最底层怎么跑
+- 🎮 **Game design** — 开放世界与空间叙事研究，实习进行中
 
-### [atj2127-x09-mp4-baremetal](https://github.com/kkt-sys/atj2127-x09-mp4-baremetal)
-在 Actions ATJ2127（X09）MP4 播放器上裸机运行的 MIPS32 3D 游戏与逆向工具链：DOOM 风格光线投射、OutRun 式赛车、Dark OS。没有操作系统，直接和硬件对话。
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [🕹️ atj2127-x09-mp4-baremetal](https://github.com/kkt-sys/atj2127-x09-mp4-baremetal)
+
+在 Actions ATJ2127（X09）MP4 播放器上裸机运行的 MIPS32 3D 游戏与逆向工具链：DOOM 风格光线投射、OutRun 式赛车、Dark OS。
+
+没有操作系统，直接和硬件对话。
 
 `C` `MIPS32` `Bare-metal` `Reverse Engineering` `Raycasting`
 
-### VoiceMind *(in progress, private)*
-Windows 11 本地优先 AI 语音输入 + Prompt 编译器 + 私有 Markdown 知识库。Tauri 2 + Rust / React，语音不上云，知识库自动生长。
+</td>
+<td width="50%" valign="top">
 
-`Tauri` `Rust` `React` `Local-first` `Voice AI`
+### 🎙️ VoiceMind *(in progress)*
 
-## 🛠️ Tech Stack
+Windows 11 本地优先 AI 语音输入 + Prompt 编译器 + 私有 Markdown 知识库。
 
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+语音不上云，知识库自动生长。当前 v0.3 已验收，W2 收尾中。
+
+`Tauri 2` `Rust` `React` `Local-first` `Voice AI`
+
+</td>
+</tr>
+</table>
+
+## 🛠️ Tech Stack & Skills
+
+<div align="center">
+
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![AutoCAD](https://img.shields.io/badge/AutoCAD-E51050?style=for-the-badge&logo=autodesk&logoColor=white)
+
+</div>
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=kkt-sys&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B0614&title_color=B9A7FF&icon_color=7C5CFF&text_color=CFC7EA" alt="GitHub Stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kkt-sys&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B0614&title_color=B9A7FF&text_color=CFC7EA" alt="Top Languages"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=kkt-sys&theme=tokyonight&hide_border=true&background=0B0614&ring=7C5CFF&fire=B9A7FF&currStreakLabel=B9A7FF" alt="GitHub Streak"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kkt-sys&theme=tokyo-night&hide_border=true&bg_color=0B0614&color=B9A7FF&line=7C5CFF&point=FFFFFF" alt="Activity Graph" width="100%"/>
+
+</div>
 
 ## 🎯 Now
 
 - 🔨 VoiceMind W2 收尾：SQLite 全文索引、三级上屏注入、真实应用验收
-- 🌱 探索 AI 前端 / 生成式 UI 在环境设计表达中的应用
-- 🎮 游戏策划实习中，研究开放世界与空间叙事
+- 🌱 AI 前端 / 生成式 UI × 环境设计规范（DESIGN.md）探索中
+- 🎮 游戏策划实习，研究开放世界与空间叙事
 
 ## 💡 Philosophy
 
@@ -62,5 +101,7 @@ Windows 11 本地优先 AI 语音输入 + Prompt 编译器 + 私有 Markdown 知
 <div align="center">
 
 *Design is how it works in space. Agent is how it works for you.*
+
+![Profile Views](https://komarev.com/ghpvc/?username=kkt-sys&color=7C5CFF&style=flat-square&label=Profile+Views)
 
 </div>
